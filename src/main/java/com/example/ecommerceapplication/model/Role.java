@@ -1,14 +1,11 @@
 package com.example.ecommerceapplication.model;
 
 import jakarta.persistence.*;
-import jakarta.validation.constraints.NotNull;
-import jdk.jfr.Name;
-import lombok.Getter;
 import lombok.NoArgsConstructor;
-import org.hibernate.validator.constraints.Length;
 
 @Entity
 @NoArgsConstructor
+@Table(name = "roles")
 public class Role {
 
 

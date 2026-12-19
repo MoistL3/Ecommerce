@@ -7,13 +7,12 @@ import org.springframework.data.domain.Sort;
 
 @Data
 @AllArgsConstructor
-@NoArgsConstructor
 
 public class PageRequestDto {
-    private Integer page = 0;
-    private Integer size = 10;
-    private String sortBy = "id";
-    private String direction = "ASC";
+    private  Integer page = 0;
+    private  Integer size = 10;
+    private   String sortBy = "id";
+    private  String direction = "ASC";
 
     public Sort.Direction getSortDirection (){
         return direction.equalsIgnoreCase("DESC")

@@ -9,7 +9,6 @@ import org.springframework.stereotype.Service;
 @Service
 public interface CategoryService {
     PageResponseDto<Object> getAllCategories(PageRequestDto PageRequestDto);
-
     CategoryDto addCategory(CategoryDto categoryDto);
     CategoryDto deleteCategory(Long categoryId);
     CategoryDto updateCategory(CategoryDto categoryDto, Long categoryId);
