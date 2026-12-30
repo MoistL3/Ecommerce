@@ -9,18 +9,27 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.util.HashSet;
+import java.util.Set;
+
 @NoArgsConstructor
 @AllArgsConstructor
 @Getter
 @Setter
 @Entity
-@Table(name = "users")
+@Table(name = "users" ,
+    uniqueConstraints = {
+        @UniqueConstraint(columnNames = "user_name") ,
+        @UniqueConstraint(columnNames = "email")
+    })
 public class User {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id ;
+    @Column(name = "id")
+    private Long userId ;
     @NotBlank
     @Size(max = 20)
+    @Column(name = "user_name")
     private String userName ;
     @NotBlank
     @Size(max = 200)
@@ -35,8 +44,20 @@ public class User {
     public User(String userName , String email , String password){
         this.email= email ;
         this.password = password ;
-        this.userName = userName ; 
+        this.userName = userName ;
     }
+
+    @Getter
+    @Setter
+    @ManyToMany(cascade = {CascadeType.MERGE , CascadeType.MERGE} ,
+    fetch = FetchType.EAGER)
+    @JoinTable(
+            name = "user_roles",
+            joinColumns = @JoinColumn(name = "user_id") ,
+            inverseJoinColumns = @JoinColumn(name = "role_id"))
+    private Set<Role> roles = new HashSet<>() ;
+
+
 
 
 }
