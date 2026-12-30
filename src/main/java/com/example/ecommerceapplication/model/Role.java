@@ -2,6 +2,7 @@ package com.example.ecommerceapplication.model;
 
 import jakarta.persistence.*;
 import lombok.NoArgsConstructor;
+import lombok.ToString;
 
 import java.util.HashSet;
 import java.util.Set;
@@ -16,6 +17,7 @@ public class Role {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "role_id")
     private Integer roleId ;
+    @ToString.Exclude
     @Enumerated(EnumType.STRING)
     @Column(length = 20 , name = "role_name")
     private AppRole roleName ;

@@ -4,10 +4,7 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
 import java.util.HashSet;
 import java.util.Set;
@@ -57,7 +54,18 @@ public class User {
             inverseJoinColumns = @JoinColumn(name = "role_id"))
     private Set<Role> roles = new HashSet<>() ;
 
+    @ToString.Exclude
+    @OneToMany(mappedBy = "user",
+    cascade = {CascadeType.MERGE , CascadeType.PERSIST},
+    orphanRemoval = true)
+    private Set<Product> products = new HashSet<>() ;
 
+    @Getter
+    @ManyToMany
+    @JoinTable(name = "users_addresses",
+    joinColumns = @JoinColumn(name = "user_id"),
+    inverseJoinColumns = @JoinColumn(name = "address_id"))
+    private Set<Address> addresses= new HashSet<>() ;
 
 
 }

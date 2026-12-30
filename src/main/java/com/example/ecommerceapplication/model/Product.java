@@ -6,10 +6,12 @@ import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
 @Entity
+@Table(name = "products")
 @Getter
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
+@ToString
 
 
 
@@ -33,4 +35,7 @@ public class Product {
     @JoinColumn(name =  "category_id")
     private Category category ;
 
+    @ManyToOne
+    @JoinColumn(name = "seller_id")
+    private User user ;
 }
