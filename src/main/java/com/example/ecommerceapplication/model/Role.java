@@ -1,7 +1,9 @@
 package com.example.ecommerceapplication.model;
 
 import jakarta.persistence.*;
+import lombok.Getter;
 import lombok.NoArgsConstructor;
+import lombok.Setter;
 import lombok.ToString;
 
 import java.util.HashSet;
@@ -10,6 +12,8 @@ import java.util.Set;
 @Entity
 @NoArgsConstructor
 @Table(name = "roles")
+@Getter
+@Setter
 public class Role {
 
 
