@@ -1,9 +1,8 @@
 package com.example.ecommerceapplication.controller;
 
-import com.example.ecommerceapplication.PayLoad.PageRequestDto;
-import com.example.ecommerceapplication.Response.ApiResponse;
-import com.example.ecommerceapplication.PayLoad.CategoryDto;
-import com.example.ecommerceapplication.PayLoad.CategoryResponse;
+import com.example.ecommerceapplication.PayLoad.Request.PageRequestDto;
+import com.example.ecommerceapplication.PayLoad.Response.ApiResponse;
+import com.example.ecommerceapplication.PayLoad.Dto.CategoryDto;
 import com.example.ecommerceapplication.config.AppConstants;
 import com.example.ecommerceapplication.service.CategoryService;
 import jakarta.validation.Valid;

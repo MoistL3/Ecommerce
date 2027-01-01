@@ -1,5 +1,6 @@
-package com.example.ecommerceapplication.PayLoad;
+package com.example.ecommerceapplication.PayLoad.Response;
 
+import com.example.ecommerceapplication.PayLoad.Dto.CategoryDto;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;

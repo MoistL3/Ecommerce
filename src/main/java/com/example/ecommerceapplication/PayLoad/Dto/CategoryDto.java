@@ -1,4 +1,4 @@
-package com.example.ecommerceapplication.PayLoad;
+package com.example.ecommerceapplication.PayLoad.Dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
