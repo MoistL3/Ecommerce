@@ -1,4 +1,4 @@
-package com.example.ecommerceapplication.Response;
+package com.example.ecommerceapplication.PayLoad.Response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.AllArgsConstructor;
