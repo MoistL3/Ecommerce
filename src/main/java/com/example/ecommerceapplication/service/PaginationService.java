@@ -1,7 +1,7 @@
 package com.example.ecommerceapplication.service;
 
-import com.example.ecommerceapplication.PayLoad.PageRequestDto;
-import com.example.ecommerceapplication.Response.PageResponseDto;
+import com.example.ecommerceapplication.PayLoad.Request.PageRequestDto;
+import com.example.ecommerceapplication.PayLoad.Response.PageResponseDto;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
