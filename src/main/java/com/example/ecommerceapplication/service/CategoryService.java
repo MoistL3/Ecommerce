@@ -1,9 +1,8 @@
 package com.example.ecommerceapplication.service;
 
-import com.example.ecommerceapplication.PayLoad.CategoryDto;
-import com.example.ecommerceapplication.PayLoad.PageRequestDto;
-import com.example.ecommerceapplication.Response.PageResponseDto;
-import org.springframework.data.domain.jaxb.SpringDataJaxb;
+import com.example.ecommerceapplication.PayLoad.Dto.CategoryDto;
+import com.example.ecommerceapplication.PayLoad.Request.PageRequestDto;
+import com.example.ecommerceapplication.PayLoad.Response.PageResponseDto;
 import org.springframework.stereotype.Service;
 
 @Service
