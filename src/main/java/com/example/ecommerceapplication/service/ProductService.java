@@ -1,9 +1,8 @@
 package com.example.ecommerceapplication.service;
 
-import com.example.ecommerceapplication.PayLoad.PageRequestDto;
-import com.example.ecommerceapplication.PayLoad.ProductDto;
-import com.example.ecommerceapplication.PayLoad.ProductResponse;
-import com.example.ecommerceapplication.Response.PageResponseDto;
+import com.example.ecommerceapplication.PayLoad.Request.PageRequestDto;
+import com.example.ecommerceapplication.PayLoad.Dto.ProductDto;
+import com.example.ecommerceapplication.PayLoad.Response.PageResponseDto;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
