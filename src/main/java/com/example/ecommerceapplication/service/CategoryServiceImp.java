@@ -2,22 +2,16 @@ package com.example.ecommerceapplication.service;
 
 import com.example.ecommerceapplication.Exceptions.APIException;
 import com.example.ecommerceapplication.Exceptions.ResourceNotFoundException;
-import com.example.ecommerceapplication.PayLoad.CategoryDto;
-import com.example.ecommerceapplication.PayLoad.CategoryResponse;
-import com.example.ecommerceapplication.PayLoad.PageRequestDto;
-import com.example.ecommerceapplication.PayLoad.ProductDto;
+import com.example.ecommerceapplication.PayLoad.Dto.CategoryDto;
+import com.example.ecommerceapplication.PayLoad.Request.PageRequestDto;
 import com.example.ecommerceapplication.Repository.CategoryRepository;
-import com.example.ecommerceapplication.Response.PageResponseDto;
+import com.example.ecommerceapplication.PayLoad.Response.PageResponseDto;
 import com.example.ecommerceapplication.model.Category;
-import com.example.ecommerceapplication.model.Product;
 import org.modelmapper.ModelMapper;
 import org.springframework.data.domain.Page;
-import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
-import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
-import java.util.List;
 import java.util.Optional;
 
 @Service

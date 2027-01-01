@@ -1,8 +1,7 @@
-package com.example.ecommerceapplication.PayLoad;
+package com.example.ecommerceapplication.PayLoad.Request;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
-import lombok.NoArgsConstructor;
 import org.springframework.data.domain.Sort;
 
 @Data

@@ -1,8 +1,7 @@
-package com.example.ecommerceapplication.Response;
+package com.example.ecommerceapplication.PayLoad.Response;
 
 import lombok.Data;
 import org.springframework.data.domain.Page;
-import org.springframework.data.domain.PageRequest;
 
 import java.util.List;
 @Data
