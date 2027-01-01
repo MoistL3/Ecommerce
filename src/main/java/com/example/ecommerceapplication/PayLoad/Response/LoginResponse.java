@@ -1,4 +1,4 @@
-package com.example.ecommerceapplication.PayLoad;
+package com.example.ecommerceapplication.PayLoad.Response;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -10,6 +10,7 @@ import java.util.List;
 @AllArgsConstructor
 @NoArgsConstructor
 public class LoginResponse {
+    private Long id;
     private String jwtToken ;
     private String userName ;
     private List<String> roles ;

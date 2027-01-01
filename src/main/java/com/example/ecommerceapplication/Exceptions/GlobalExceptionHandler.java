@@ -1,6 +1,6 @@
 package com.example.ecommerceapplication.Exceptions;
 
-import com.example.ecommerceapplication.Response.ApiResponse;
+import com.example.ecommerceapplication.PayLoad.Response.ApiResponse;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
